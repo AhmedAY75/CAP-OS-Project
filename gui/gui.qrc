@@ -1,0 +1,45 @@
+<RCC>
+    <qresource prefix="/">
+        <file>logo.svg</file>
+        <file>logo_mark.svg</file>
+        <file>qml/AppButton.qml</file>
+        <file>qml/AppCombo.qml</file>
+        <file>qml/AppField.qml</file>
+        <file>qml/AttendancePage.qml</file>
+        <file>qml/Background.qml</file>
+        <file>qml/Card.qml</file>
+        <file>qml/CodePage.qml</file>
+        <file>qml/ConfirmDialog.qml</file>
+        <file>qml/CountText.qml</file>
+        <file>qml/CoursesPage.qml</file>
+        <file>qml/Dashboard.qml</file>
+        <file>qml/FirstPasswordPage.qml</file>
+        <file>qml/GradesPage.qml</file>
+        <file>qml/HomeView.qml</file>
+        <file>qml/Icon.qml</file>
+        <file>qml/IconButton.qml</file>
+        <file>qml/LoginPage.qml</file>
+        <file>qml/Logo.qml</file>
+        <file>qml/Main.qml</file>
+        <file>qml/MyAttendancePage.qml</file>
+        <file>qml/MyCoursesPage.qml</file>
+        <file>qml/OsDemoPage.qml</file>
+        <file>qml/PageFrame.qml</file>
+        <file>qml/PasswordPage.qml</file>
+        <file>qml/PasswordRules.qml</file>
+        <file>qml/ProfilePage.qml</file>
+        <file>qml/ProgressRing.qml</file>
+        <file>qml/qmldir</file>
+        <file>qml/QrView.qml</file>
+        <file>qml/ReportPage.qml</file>
+        <file>qml/SettingsButtons.qml</file>
+        <file>qml/StaffReportPage.qml</file>
+        <file>qml/StatCard.qml</file>
+        <file>qml/StudentsPage.qml</file>
+        <file>qml/Theme.qml</file>
+        <file>qml/Tile.qml</file>
+        <file>qml/TimeChips.qml</file>
+        <file>qml/Toast.qml</file>
+        <file>qml/TopBar.qml</file>
+    </qresource>
+</RCC>

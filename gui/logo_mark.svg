@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -200 1303 660" width="1303" height="660">
+  <!-- CAP logo, redrawn as a vector so it stays sharp at any size -->
+  <!-- roof -->
+  <path d="M300,-4 Q455,-66 530,-146 Q605,-66 760,-4" fill="none" stroke="#B0121B" stroke-width="42" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <!-- c -->
+  <path d="M317,166 A145,150 0 1 0 317,228 L227,228 A53,76 0 1 1 227,166 Z" fill="#6E6E6E"/>
+  <!-- a: circle + stem -->
+  <circle cx="524.5" cy="189.5" r="157.5" fill="#B0121B"/>
+  <rect x="630" y="30" width="63" height="319" rx="31.5" ry="31.5" fill="#B0121B"/>
+  <!-- check mark -->
+  <polyline points="445,190 502,251 607,132" fill="none" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- p: stem + bowl with a hole -->
+  <path d="M721,53 H814 V455 H721 Z M735,197 A143,147 0 1 1 1021,197 A143,147 0 1 1 735,197 Z M926.5,197 A58,75 0 1 0 810.5,197 A58,75 0 1 0 926.5,197 Z" fill="#6E6E6E"/>
+</svg>

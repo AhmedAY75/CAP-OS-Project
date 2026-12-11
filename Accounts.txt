@@ -1,0 +1,43 @@
+CAP - Accounts
+==============
+
+
+ADMIN
+-----
+Username     Password   Name
+admin        admin      System Admin
+
+
+DOCTORS
+-------
+Username     Password   Full name                         Course
+Youssef      1234       Dr. Mohamed Youssef               SET214 Signals and Systems
+Fatma        1234       Dr. Fatma Saqr                    SET213 Operating Systems
+Ahmed        1234       Dr. Ahmed Othman                  SET212 Software Engineering 2
+Mona         1234       Dr. Mona Shoman                   SET211 Object-Oriented Analysis and Design
+Khairy       1234       Dr. Mohamed Khairy                MCE112 Thermodynamics
+
+
+TEACHING ASSISTANTS
+-------------------
+Username     Password   Full name                         Courses
+Hany         1234       Eng. Mohamed Hany                 SET211, SET214
+Rahma        1234       Eng. Rahma Ali                    SET213, SET214
+Reem         1234       Eng. Reem Waleed                  SET212
+Doaa         1234       Eng. Doaa Amin                    SET212
+Hussein      1234       Eng. Hussein Mohamed              SET211
+Reham        1234       Eng. Reham Mohamed                SET213
+Gaber        1234       Eng. Abdelrahman Gaber            SET214
+Hatem        1234       Eng. Mohamed Hatem                MCE112
+Nahla        1234       Eng. Nahla Ahmed                  MCE112
+Aya          1234       Eng. Aya Hossam Eldin Ahmed       MCE112
+Mayada       1234       Eng. Mayada Alaa                  SET214
+Hager        1234       Eng. Hager Rabie                  SET211
+Asmaa        1234       Eng. Asmaa Elbaghdady             SET212
+Mohamed      1234       Eng. Abdelrahman Mohamed Eissa    MCE112
+
+
+STUDENTS
+--------
+Username = university ID, first password = the same ID (example: 122500002 / 122500002).
+The student must change the password on the first login.

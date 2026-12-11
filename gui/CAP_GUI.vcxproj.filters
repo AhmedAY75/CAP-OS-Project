@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{71ED8ED8-ACB9-4CE9-BBE1-E00B30144E11}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;moc;h;def;odl;idl;res;</Extensions>
+    </Filter>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{71ED8ED8-ACB9-4CE9-BBE1-E00B30144E11}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;moc;h;def;odl;idl;res;</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Backend.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="qrcodegen\qrcodegen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="Backend.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <ClInclude Include="..\core\cap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\os\os_features.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="qrcodegen\qrcodegen.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="debug\moc_Backend.cpp">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <ClCompile Include="release\moc_Backend.cpp">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <CustomBuild Include="debug\moc_predefs.h.cbt">
+      <Filter>Generated Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="release\moc_predefs.h.cbt">
+      <Filter>Generated Files</Filter>
+    </CustomBuild>
+    <ClCompile Include="debug\qrc_gui.cpp">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <ClCompile Include="release\qrc_gui.cpp">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="qml\AppButton.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\AppCombo.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\AppField.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\AttendancePage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Background.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Card.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\CodePage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\ConfirmDialog.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\CountText.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\CoursesPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Dashboard.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\FirstPasswordPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\GradesPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\HomeView.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Icon.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\IconButton.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\LoginPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Logo.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Main.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\MyAttendancePage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\MyCoursesPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\OsDemoPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\PageFrame.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\PasswordPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\PasswordRules.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\ProfilePage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\ProgressRing.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\QrView.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\ReportPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\SettingsButtons.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\StaffReportPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\StatCard.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\StudentsPage.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Theme.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Tile.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\TimeChips.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\Toast.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\TopBar.qml">
+      <Filter>Resource Files</Filter>
+    </None>
+    <CustomBuild Include="gui.qrc">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <None Include="logo.svg">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="logo_mark.svg">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="qml\qmldir">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>
